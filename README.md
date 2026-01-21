@@ -1,1 +1,1 @@
-Una breve descripción del proyecto. 
+Proyecto Git - Modificado en desarrollo
